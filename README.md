@@ -1,6 +1,6 @@
-# Hi there, I'm Raul Baez Camarillo 👋 
+# Hi there, I'm Raul Baez Camarillo
 
-### 🏗️ Architecting Scalable & Clean Ecosystems
+### Architecting Scalable & Clean Ecosystems
 
 I am a Senior Software Architect focused on solving the complexity of large-scale applications through standardized architectural patterns. Currently, I'm building **HexaGen**, a cross-language ecosystem of scaffolding tools designed to enforce **Hexagonal Architecture** and **SOLID** principles.
 
